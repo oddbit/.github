@@ -1,52 +1,67 @@
 ![Banner](./banner.jpg)
-![GitHub Org’s stars](https://img.shields.io/github/stars/oddbit?style=social)
 
-# 👋 Oh, hello there...
+![GitHub Org's stars](https://img.shields.io/github/stars/oddbit?style=social)
 
-We’re **Oddbit**, a software development agency based in Bali, building digital products and long-term partnerships with clients across the world.  
+# Oddbit
 
-We’re a **tight, cross-functional unit** of engineers, designers, and problem solvers who care deeply about what we build and the people we build it with.  
-We don’t just write code. We solve problems, translate ideas into scalable systems, and help businesses grow through clarity and craftsmanship.
+> Building digital solutions for long-lasting partnerships.
 
-> “We create better solutions, together.”
+Oddbit is a software development studio based in Bali, building web apps, mobile apps, and cloud solutions for clients around the world. We started in 2017.
 
----
+We are a team of engineers who care about what we build and who we build it with. We work as your tech partner, with a shared sense of ownership and responsibility. Not a vendor shipping tickets.
 
-## 🧭 What We Do
-
-- **Technical Architecture & System Design** – building strong, scalable foundations  
-- **Full-Stack Development & Maintenance** – reliable engineering across platforms  
-- **Rapid Prototyping & Validation** – move fast, learn early, and iterate well  
-- **UX / UI & Brand Strategy** – connect users with clear design and purpose  
-- **Workshops & Discovery** – align goals, define your MVP, and get started right  
-
-We are technology-agnostic and fluent in AWS, Azure, JavaScript, TypeScript, Flutter, and more.  
-But above all, we speak **clarity**, **ownership**, and **commitment**.
+**9+ years. 50+ projects delivered. Google Cloud Partner.**
 
 ---
 
-## 🤝 How We Work
+## Open source we maintain
 
-- **Flexible collaboration** – we adapt to your process  
-- **Team extension** – your team is our team  
-- **Long-term mindset** – multi-year partnerships are our default  
-- **Transparent communication** – async-ready, globally aligned  
-- **Genuine care** – your success is our success  
+This profile is where we publish the tools we build for our own projects and release for anyone to use. Browse them, fork them, run them in production.
 
-We believe trust is built through consistency, clear communication, and shared values.
+Found a bug or need a feature? Open an issue or email hello@oddbit.id. We read every one.
+
+**Flutter and Dart**
+
+- **[flutter_facebook_app_events](https://oddb.it/flutter-fb-events):** Flutter plugin for the Meta App Events SDK. Our most adopted package, with 93k+ downloads.
+- **[flutter-schema-org](https://oddb.it/flutter-schema-gh):** auto-generated JSON-LD classes for the Schema.org vocabulary.
+- **[dart-json-delta](https://oddb.it/flutter-json-delta-gh):** serialize only the fields that changed in a Dart object.
+
+**TypeScript and AI**
+
+- **[tanam](https://oddb.it/tanam):** self-hosted CMS on Firebase with AI ghostwriting via Genkit. 180+ stars.
+- **[genkitx-deepseek](deepseek-gh):** Firebase Genkit plugin for DeepSeek models.
+
+Find our published packages on [pub.dev](https://oddb.it/pubdev) and [npm](https://oddb.it/4px).
 
 ---
 
-## 🌏 About Us
+## What we build for clients
 
-Founded in 2017, Oddbit has grown into a trusted development partner for international clients.  
-Our position between Asia and the West helps us bridge time zones and cultures naturally.  
-We deliver high-quality work with calm, clarity, and care.
+We turn ideas into products: discovery workshops and prototypes through to full-stack development, cloud architecture, and long-term maintenance. Recent work leans into AI-native products, MCP servers, and Cloudflare Workers.
+
+A few things we shipped:
+
+- **[Rekap](https://oddb.it/rekap):** talk to your financial data like you would talk to a person. Ask where the money went last quarter, get the answer in seconds.
+- **[shrtnr](https://oddb.it/shrtnr-info):** AI-native open-source URL shortener with a built-in MCP server, click analytics, custom slugs, and a TypeScript SDK.
+- **[FarmGate](https://oddb.it/farmgate):** a digital marketplace for livestock trading in Australia, built with Flutter and Firebase.
+
+We are technology-agnostic and work across Firebase, Google Cloud, Flutter, TypeScript, and AI tooling like Genkit.
 
 ---
 
-## 🔗 Let’s Connect
+## How we work
 
-- 🌐 [www.oddbit.id](https://www.oddbit.id)  
-- 💬 [LinkedIn](https://www.linkedin.com/company/oddbit)  
-- ✉️ hello@oddbit.id  
+- **Team extension:** we plug into your team and adapt to how you already work.
+- **Trust and transparency:** daily check-ins, shared channels, regular updates.
+- **Shared ownership:** we treat your success as our own.
+- **Long-term by default:** most of our partnerships run for years.
+
+---
+
+## Let's talk
+
+Whether you want to ask about one of our open source projects or talk through a product you need built, reach out. Any conversation is welcome.
+
+- 🌐 [oddbit.id](https://oddb.it/website)
+- ✉️ hello@oddbit.id
+- 💬 [LinkedIn](https://oddb.it/linkedin)
